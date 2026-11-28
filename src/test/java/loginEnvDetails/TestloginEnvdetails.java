@@ -16,7 +16,7 @@ public class TestloginEnvdetails {
 		driver.get("https://practicetestautomation.com/practice-test-login/");
 		driver.manage().window().maximize();
 		driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(30));
-		
+		// totest correctly push the code to the sysytem
 		
 	}
 	@AfterClass
